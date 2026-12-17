@@ -14,6 +14,7 @@ EXPLANATION = (
 
 
 def main() -> None:
+    assert EXPLANATION.count(".") == 1, "one sentence only"
     assert len(EXPLANATION.split()) <= 25
     assert len(EXPLANATION) <= 200
     os.makedirs("/output", exist_ok=True)

@@ -1,4 +1,4 @@
-"""Explain a modern job to grandma, first draft to one sentence.
+"""Explain a modern job to grandma, revised to one sentence.
 
 The job is working with AI: ask nicely, then fix the confident
 mistakes. Plain words grandma would use herself, 19 words,
